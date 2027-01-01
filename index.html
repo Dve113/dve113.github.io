@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HydroViz – Trink-Comic für iPhone und Apple Watch</title>
+  <meta name="description" content="HydroViz macht aus deinen Getränken einen Comic. Trink-Tracker für iPhone und Apple Watch.">
+  <style>
+    :root { --ink: #1A1033; --ink2: #5A5178; --line: #1A1033; --page: #E9EDFF; --card: #FFFFFF; --accent: #6A27DB; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #F6F3FF; --ink2: #BDB4E3; --line: #BDB4E3; --page: #15102B; --card: #2A2250; --accent: #C5A8FF; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+    nav { font-size: 15px; margin-bottom: 28px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+    h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 20px; margin: 34px 0 8px; }
+    p, li { margin: 0 0 10px; overflow-wrap: break-word; }
+    ul { padding-left: 20px; }
+    .meta { color: var(--ink2); font-size: 15px; margin-bottom: 24px; }
+    .summary { background: var(--card); border: 3px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+    .summary p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); }
+    hr { border: 0; border-top: 3px solid var(--line); margin: 44px 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>HydroViz</h1>
+  <p class="meta">Trink-Tracker für iPhone und Apple Watch</p>
+  <div class="summary">
+    <p>Rosi ist eine Rosine. Mit jedem Schluck, den du einträgst, quillt sie ein Stück weiter zur Traube auf, und jedes Getränk zeichnet ein neues Bild in deinen Tages-Comic.</p>
+  </div>
+  <h2>Hilfe und Rechtliches</h2>
+  <ul>
+    <li><a href="https://dve113.github.io/hydroviz-privacy/support.html">Support</a></li>
+    <li><a href="https://dve113.github.io/hydroviz-privacy/">Datenschutz</a></li>
+  </ul>
+  <hr>
+  <div lang="en">
+  <h2>English</h2>
+  <p>HydroViz is a water tracker for iPhone and Apple Watch. Rosi is a raisin. Every sip you log plumps her up into a grape, and every drink draws a new panel in your daily comic.</p>
+  <ul>
+    <li><a href="https://dve113.github.io/hydroviz-privacy/support.html#en">Support</a></li>
+    <li><a href="https://dve113.github.io/hydroviz-privacy/en.html">Privacy</a></li>
+  </ul>
+  </div>
+</main>
+</body>
+</html>
